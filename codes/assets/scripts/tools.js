@@ -178,14 +178,14 @@ createUI.pcOnly = (container, heading, tool, storage) => {
 
   const tooltip = c("tool-tooltip");
   tooltip.className = "pc-only-tooltip";
-  tooltip.setAttribute("text", "PC専用です。");
+  tooltip.setAttribute("text", "PCでのみ使用可能です。");
 
   const badge = c("span");
   badge.className = "pc-only-badge";
   badge.setAttribute("role", "img");
   badge.setAttribute("tabindex", "0");
   badge.setAttribute("aria-label", "PC専用です");
-  badge.innerHTML = '<i data-lucide="monitor-x" aria-hidden="true"></i>';
+  badge.innerHTML = '<i data-lucide="laptop" aria-hidden="true"></i>';
 
   tooltip.appendChild(badge);
   heading.appendChild(tooltip);
@@ -193,7 +193,7 @@ createUI.pcOnly = (container, heading, tool, storage) => {
   const notice = c("div");
   notice.className = "pc-only-notice";
   notice.setAttribute("role", "note");
-  notice.innerHTML = '<i data-lucide="monitor" aria-hidden="true"></i><p>このツールはPC専用です。パソコンからアクセスしてください。</p>';
+  notice.innerHTML = '<i data-lucide="laptop" aria-hidden="true"></i><p>このツールはPC専用です。パソコンからアクセスしてください。</p>';
   tool.before(notice);
 
   const create = storage?.get("createIcons");
