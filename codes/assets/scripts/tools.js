@@ -198,7 +198,10 @@ createUI.pcOnly = (container, heading, tool, storage) => {
 
   const create = storage?.get("createIcons");
   const icons = storage?.get("lucideIcons");
-  if (create && icons) create({ icons, root: heading });
+  if (create && icons) {
+    create({ icons, root: heading });
+    create({ icons, root: notice });
+  }
 
   return () => {
     container.classList.remove("pc-only");
