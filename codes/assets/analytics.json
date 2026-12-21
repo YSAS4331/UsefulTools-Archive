@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-20T19:19:27.068958+00:00",
+  "generated_at": "2026-12-21T22:38:14.640387+00:00",
   "period": {
-    "start": "2026-12-14",
-    "end": "2026-12-20",
+    "start": "2026-12-15",
+    "end": "2026-12-21",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 1545,
-    "visits": 380,
-    "sample_interval": 1.1211901306240928
+    "pageviews": 1416,
+    "visits": 316,
+    "sample_interval": 1.1255961844197138
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 479,
-      "visits": 119
+      "pageviews": 455,
+      "visits": 101
     },
     {
       "path": "/tools/web-playground/",
-      "pageviews": 330,
-      "visits": 153
+      "pageviews": 329,
+      "visits": 151
     },
     {
       "path": "/tools/media-player/",
-      "pageviews": 228,
-      "visits": 10
-    },
-    {
-      "path": "/tools/image-editor/",
-      "pageviews": 176,
-      "visits": 39
+      "pageviews": 217,
+      "visits": 3
     },
     {
       "path": "/tools/json-formatter/",
-      "pageviews": 142,
-      "visits": 6
+      "pageviews": 134,
+      "visits": 1
+    },
+    {
+      "path": "/tools/image-editor/",
+      "pageviews": 129,
+      "visits": 20
     },
     {
       "path": "/games/typing/",
@@ -43,14 +43,9 @@
       "visits": 12
     },
     {
-      "path": "/tools/business-card-maker/",
-      "pageviews": 39,
-      "visits": 10
-    },
-    {
       "path": "/sitemap/",
-      "pageviews": 33,
-      "visits": 7
+      "pageviews": 35,
+      "visits": 6
     },
     {
       "path": "/tools/typing/",
@@ -59,11 +54,6 @@
     },
     {
       "path": "/tools/character-counter/",
-      "pageviews": 12,
-      "visits": 6
-    },
-    {
-      "path": "/tools/base-converter/",
       "pageviews": 9,
       "visits": 4
     },
@@ -73,27 +63,37 @@
       "visits": 2
     },
     {
+      "path": "/tools/base-converter/",
+      "pageviews": 6,
+      "visits": 2
+    },
+    {
+      "path": "/terms/",
+      "pageviews": 4,
+      "visits": 1
+    },
+    {
       "path": "//",
       "pageviews": 2,
       "visits": 2
     },
     {
-      "path": "/terms/",
+      "path": "/privacy/",
       "pageviews": 2,
+      "visits": 1
+    },
+    {
+      "path": "/tools/url-encoder/",
+      "pageviews": 1,
       "visits": 0
     },
     {
-      "path": "/privacy/",
+      "path": "/tools/unit-converter/",
       "pageviews": 1,
       "visits": 0
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-14",
-      "pageviews": 168,
-      "visits": 82
-    },
     {
       "date": "2026-12-15",
       "pageviews": 223,
@@ -121,8 +121,13 @@
     },
     {
       "date": "2026-12-20",
-      "pageviews": 13,
-      "visits": 8
+      "pageviews": 51,
+      "visits": 25
+    },
+    {
+      "date": "2026-12-21",
+      "pageviews": 1,
+      "visits": 1
     }
   ]
 }
