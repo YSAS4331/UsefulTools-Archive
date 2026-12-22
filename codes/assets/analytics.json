@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-21T22:38:14.640387+00:00",
+  "generated_at": "2026-12-22T20:51:55.268670+00:00",
   "period": {
-    "start": "2026-12-15",
-    "end": "2026-12-21",
+    "start": "2026-12-16",
+    "end": "2026-12-22",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 1416,
-    "visits": 316,
-    "sample_interval": 1.1255961844197138
+    "pageviews": 1195,
+    "visits": 216,
+    "sample_interval": 1.1523625843780134
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 455,
-      "visits": 101
+      "pageviews": 379,
+      "visits": 75
     },
     {
       "path": "/tools/web-playground/",
-      "pageviews": 329,
-      "visits": 151
+      "pageviews": 251,
+      "visits": 94
     },
     {
       "path": "/tools/media-player/",
-      "pageviews": 217,
-      "visits": 3
+      "pageviews": 205,
+      "visits": 2
     },
     {
       "path": "/tools/json-formatter/",
-      "pageviews": 134,
+      "pageviews": 128,
       "visits": 1
     },
     {
       "path": "/tools/image-editor/",
-      "pageviews": 129,
-      "visits": 20
+      "pageviews": 97,
+      "visits": 10
     },
     {
       "path": "/games/typing/",
@@ -44,7 +44,7 @@
     },
     {
       "path": "/sitemap/",
-      "pageviews": 35,
+      "pageviews": 32,
       "visits": 6
     },
     {
@@ -53,23 +53,13 @@
       "visits": 10
     },
     {
-      "path": "/tools/character-counter/",
-      "pageviews": 9,
-      "visits": 4
-    },
-    {
       "path": "/games/",
       "pageviews": 7,
       "visits": 2
     },
     {
-      "path": "/tools/base-converter/",
-      "pageviews": 6,
-      "visits": 2
-    },
-    {
       "path": "/terms/",
-      "pageviews": 4,
+      "pageviews": 3,
       "visits": 1
     },
     {
@@ -83,6 +73,16 @@
       "visits": 1
     },
     {
+      "path": "/tools/character-counter/",
+      "pageviews": 1,
+      "visits": 0
+    },
+    {
+      "path": "/tools/base-converter/",
+      "pageviews": 1,
+      "visits": 0
+    },
+    {
       "path": "/tools/url-encoder/",
       "pageviews": 1,
       "visits": 0
@@ -94,11 +94,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-15",
-      "pageviews": 223,
-      "visits": 101
-    },
     {
       "date": "2026-12-16",
       "pageviews": 726,
@@ -127,6 +122,11 @@
     {
       "date": "2026-12-21",
       "pageviews": 1,
+      "visits": 1
+    },
+    {
+      "date": "2026-12-22",
+      "pageviews": 2,
       "visits": 1
     }
   ]
