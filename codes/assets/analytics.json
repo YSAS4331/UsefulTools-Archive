@@ -1,41 +1,26 @@
 {
-  "generated_at": "2026-12-22T20:51:55.268670+00:00",
+  "generated_at": "2026-12-23T20:40:58.050074+00:00",
   "period": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
+    "start": "2026-12-17",
+    "end": "2026-12-23",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 1195,
-    "visits": 216,
-    "sample_interval": 1.1523625843780134
+    "pageviews": 482,
+    "visits": 123,
+    "sample_interval": 1.0168776371308017
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 379,
-      "visits": 75
+      "pageviews": 195,
+      "visits": 52
     },
     {
       "path": "/tools/web-playground/",
-      "pageviews": 251,
-      "visits": 94
-    },
-    {
-      "path": "/tools/media-player/",
-      "pageviews": 205,
-      "visits": 2
-    },
-    {
-      "path": "/tools/json-formatter/",
-      "pageviews": 128,
-      "visits": 1
-    },
-    {
-      "path": "/tools/image-editor/",
-      "pageviews": 97,
-      "visits": 10
+      "pageviews": 109,
+      "visits": 30
     },
     {
       "path": "/games/typing/",
@@ -43,14 +28,29 @@
       "visits": 12
     },
     {
+      "path": "/tools/image-editor/",
+      "pageviews": 22,
+      "visits": 6
+    },
+    {
       "path": "/sitemap/",
-      "pageviews": 32,
+      "pageviews": 22,
       "visits": 6
     },
     {
       "path": "/tools/typing/",
       "pageviews": 19,
       "visits": 10
+    },
+    {
+      "path": "/tools/media-player/",
+      "pageviews": 18,
+      "visits": 2
+    },
+    {
+      "path": "/tools/json-formatter/",
+      "pageviews": 16,
+      "visits": 1
     },
     {
       "path": "/games/",
@@ -63,22 +63,12 @@
       "visits": 1
     },
     {
-      "path": "//",
-      "pageviews": 2,
-      "visits": 2
-    },
-    {
       "path": "/privacy/",
       "pageviews": 2,
       "visits": 1
     },
     {
       "path": "/tools/character-counter/",
-      "pageviews": 1,
-      "visits": 0
-    },
-    {
-      "path": "/tools/base-converter/",
       "pageviews": 1,
       "visits": 0
     },
@@ -94,11 +84,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-16",
-      "pageviews": 726,
-      "visits": 95
-    },
     {
       "date": "2026-12-17",
       "pageviews": 126,
@@ -126,8 +111,8 @@
     },
     {
       "date": "2026-12-22",
-      "pageviews": 2,
-      "visits": 1
+      "pageviews": 15,
+      "visits": 3
     }
   ]
 }
