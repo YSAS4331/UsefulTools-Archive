@@ -1,26 +1,21 @@
 {
-  "generated_at": "2026-12-23T20:40:58.050074+00:00",
+  "generated_at": "2026-12-24T20:38:48.409262+00:00",
   "period": {
-    "start": "2026-12-17",
-    "end": "2026-12-23",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 482,
-    "visits": 123,
-    "sample_interval": 1.0168776371308017
+    "pageviews": 356,
+    "visits": 89,
+    "sample_interval": 1.0171428571428571
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 195,
-      "visits": 52
-    },
-    {
-      "path": "/tools/web-playground/",
-      "pageviews": 109,
-      "visits": 30
+      "pageviews": 148,
+      "visits": 35
     },
     {
       "path": "/games/typing/",
@@ -28,14 +23,9 @@
       "visits": 12
     },
     {
-      "path": "/tools/image-editor/",
-      "pageviews": 22,
-      "visits": 6
-    },
-    {
-      "path": "/sitemap/",
-      "pageviews": 22,
-      "visits": 6
+      "path": "/tools/web-playground/",
+      "pageviews": 53,
+      "visits": 19
     },
     {
       "path": "/tools/typing/",
@@ -53,9 +43,19 @@
       "visits": 1
     },
     {
+      "path": "/sitemap/",
+      "pageviews": 15,
+      "visits": 6
+    },
+    {
       "path": "/games/",
       "pageviews": 7,
       "visits": 2
+    },
+    {
+      "path": "/tools/image-editor/",
+      "pageviews": 6,
+      "visits": 0
     },
     {
       "path": "/terms/",
@@ -84,11 +84,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-17",
-      "pageviews": 126,
-      "visits": 34
-    },
     {
       "date": "2026-12-18",
       "pageviews": 213,
