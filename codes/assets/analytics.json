@@ -1,31 +1,26 @@
 {
-  "generated_at": "2026-12-24T20:38:48.409262+00:00",
+  "generated_at": "2026-12-25T20:33:03.213252+00:00",
   "period": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
+    "start": "2026-12-19",
+    "end": "2026-12-25",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 356,
-    "visits": 89,
-    "sample_interval": 1.0171428571428571
+    "pageviews": 144,
+    "visits": 60,
+    "sample_interval": 1.0140845070422535
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 148,
-      "visits": 35
-    },
-    {
-      "path": "/games/typing/",
-      "pageviews": 66,
-      "visits": 12
+      "pageviews": 61,
+      "visits": 23
     },
     {
       "path": "/tools/web-playground/",
-      "pageviews": 53,
-      "visits": 19
+      "pageviews": 20,
+      "visits": 6
     },
     {
       "path": "/tools/typing/",
@@ -33,29 +28,14 @@
       "visits": 10
     },
     {
-      "path": "/tools/media-player/",
-      "pageviews": 18,
-      "visits": 2
-    },
-    {
-      "path": "/tools/json-formatter/",
-      "pageviews": 16,
-      "visits": 1
+      "path": "/games/typing/",
+      "pageviews": 15,
+      "visits": 12
     },
     {
       "path": "/sitemap/",
-      "pageviews": 15,
+      "pageviews": 12,
       "visits": 6
-    },
-    {
-      "path": "/games/",
-      "pageviews": 7,
-      "visits": 2
-    },
-    {
-      "path": "/tools/image-editor/",
-      "pageviews": 6,
-      "visits": 0
     },
     {
       "path": "/terms/",
@@ -63,9 +43,24 @@
       "visits": 1
     },
     {
+      "path": "/tools/image-editor/",
+      "pageviews": 3,
+      "visits": 0
+    },
+    {
+      "path": "/games/",
+      "pageviews": 3,
+      "visits": 1
+    },
+    {
       "path": "/privacy/",
       "pageviews": 2,
       "visits": 1
+    },
+    {
+      "path": "/tools/json-formatter/",
+      "pageviews": 2,
+      "visits": 0
     },
     {
       "path": "/tools/character-counter/",
@@ -78,17 +73,17 @@
       "visits": 0
     },
     {
+      "path": "/tools/media-player/",
+      "pageviews": 1,
+      "visits": 0
+    },
+    {
       "path": "/tools/unit-converter/",
       "pageviews": 1,
       "visits": 0
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-18",
-      "pageviews": 213,
-      "visits": 30
-    },
     {
       "date": "2026-12-19",
       "pageviews": 76,
@@ -108,6 +103,11 @@
       "date": "2026-12-22",
       "pageviews": 15,
       "visits": 3
+    },
+    {
+      "date": "2026-12-24",
+      "pageviews": 1,
+      "visits": 1
     }
   ]
 }
