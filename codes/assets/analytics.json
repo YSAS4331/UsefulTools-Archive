@@ -1,36 +1,26 @@
 {
-  "generated_at": "2026-12-25T20:33:03.213252+00:00",
+  "generated_at": "2026-12-26T19:25:14.876991+00:00",
   "period": {
-    "start": "2026-12-19",
-    "end": "2026-12-25",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
     "days": 7
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 144,
-    "visits": 60,
-    "sample_interval": 1.0140845070422535
+    "pageviews": 68,
+    "visits": 30,
+    "sample_interval": 1
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 61,
-      "visits": 23
+      "pageviews": 27,
+      "visits": 15
     },
     {
       "path": "/tools/web-playground/",
-      "pageviews": 20,
-      "visits": 6
-    },
-    {
-      "path": "/tools/typing/",
-      "pageviews": 19,
-      "visits": 10
-    },
-    {
-      "path": "/games/typing/",
-      "pageviews": 15,
-      "visits": 12
+      "pageviews": 13,
+      "visits": 4
     },
     {
       "path": "/sitemap/",
@@ -38,17 +28,12 @@
       "visits": 6
     },
     {
+      "path": "/tools/typing/",
+      "pageviews": 4,
+      "visits": 3
+    },
+    {
       "path": "/terms/",
-      "pageviews": 3,
-      "visits": 1
-    },
-    {
-      "path": "/tools/image-editor/",
-      "pageviews": 3,
-      "visits": 0
-    },
-    {
-      "path": "/games/",
       "pageviews": 3,
       "visits": 1
     },
@@ -58,13 +43,13 @@
       "visits": 1
     },
     {
-      "path": "/tools/json-formatter/",
+      "path": "/tools/image-editor/",
       "pageviews": 2,
       "visits": 0
     },
     {
-      "path": "/tools/character-counter/",
-      "pageviews": 1,
+      "path": "/tools/json-formatter/",
+      "pageviews": 2,
       "visits": 0
     },
     {
@@ -84,11 +69,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-19",
-      "pageviews": 76,
-      "visits": 30
-    },
     {
       "date": "2026-12-20",
       "pageviews": 51,
