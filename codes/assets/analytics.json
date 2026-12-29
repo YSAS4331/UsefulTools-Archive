@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:11:18.536862+00:00",
+  "generated_at": "2026-12-29T21:49:33.066427+00:00",
   "period": {
     "start": "2026-12-23",
     "end": "2026-12-29",
@@ -7,15 +7,15 @@
   },
   "host": "ysas4331.pages.dev",
   "summary": {
-    "pageviews": 4,
-    "visits": 3,
+    "pageviews": 6,
+    "visits": 5,
     "sample_interval": 1
   },
   "pages": [
     {
       "path": "/",
-      "pageviews": 3,
-      "visits": 3
+      "pageviews": 5,
+      "visits": 5
     },
     {
       "path": "/tools/base-converter/",
@@ -32,6 +32,11 @@
     {
       "date": "2026-12-28",
       "pageviews": 3,
+      "visits": 2
+    },
+    {
+      "date": "2026-12-29",
+      "pageviews": 2,
       "visits": 2
     }
   ]
